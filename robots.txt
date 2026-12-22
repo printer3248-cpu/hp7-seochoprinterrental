@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://seochoprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:f950eee45fb22c484f796df0712a5cbd919956cda9911e61c0794c5415858928:ANvGM16H7lreemQleAEgWQ==
